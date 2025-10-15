@@ -1,0 +1,19 @@
+body{
+    font-family: Arial;
+
+}
+
+h1{
+    color: #333;
+    ;
+}
+
+#counter{
+    font-size: 2em;
+    color: #007BFF;
+}
+
+a {
+    text-decoration: none;
+    color: #007BFF;
+}
